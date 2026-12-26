@@ -94,17 +94,23 @@ export const VENUE_OPTIONS = [
   'S&J Industrial Precinct, Germiston',
 ] as const;
 
-export const CLIENT_LOGOS = [
-  'Rand Water',
-  'Barloworld',
-  'EnviroServ',
-  'Extrupet',
-  'Globepak',
-  'Mpact',
-  'Mentis',
-  'Sephaku',
-  'TCB',
-] as const;
+export interface ClientLogoItem {
+  name: string;
+  sector: string;
+  logoSrc?: string;
+}
+
+export const CLIENT_LOGOS: ClientLogoItem[] = [
+  { name: 'Rand Water', sector: 'Water Utility' },
+  { name: 'Barloworld', sector: 'Industrial Equipment' },
+  { name: 'EnviroServ', sector: 'Waste Management' },
+  { name: 'Extrupet', sector: 'PET Recycling' },
+  { name: 'Globepak', sector: 'Packaging' },
+  { name: 'Mpact', sector: 'Paper & Plastics' },
+  { name: 'Mentis', sector: 'Steel Grating' },
+  { name: 'Sephaku', sector: 'Cement & Aggregates' },
+  { name: 'TCB', sector: 'Industrial Services' },
+];
 
 export const SERVICE_AREA_TOWNS = [
   'Vereeniging',

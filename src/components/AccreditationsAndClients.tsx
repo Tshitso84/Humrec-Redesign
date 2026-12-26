@@ -1,5 +1,11 @@
+import { useState } from 'react';
 import { BadgeCheck, ClipboardCheck, ExternalLink, FileText } from 'lucide-react';
-import { ACCREDITATION_LIST, AccreditationKey, CLIENT_LOGOS } from '../data/humrecData';
+import {
+  ACCREDITATION_LIST,
+  AccreditationKey,
+  CLIENT_LOGOS,
+  ClientLogoItem,
+} from '../data/humrecData';
 
 interface AccreditationsAndClientsProps {
   onOpenAccreditation: (key: AccreditationKey) => void;
@@ -74,23 +80,61 @@ export function AccreditationsAndClients({
         </div>
       </section>
 
-      <section className="bg-secondary-dark py-12 lg:py-14 border-b border-on-surface-subtle/20">
+      <section className="bg-secondary-dark py-12 lg:py-14 border-b border-on-surface-subtle/20 overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center gap-6">
           <p className="font-body text-body-md text-outline text-center">
             Trusted by safety officers, HR teams, and operations leaders across South Africa.
           </p>
-          <div className="w-full grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-9 gap-3.5 items-center text-center">
-            {CLIENT_LOGOS.map((client) => (
-              <div
-                key={client}
-                className="py-3 px-2 rounded border border-on-surface-subtle/25 bg-primary/45 font-headline text-title-md font-semibold text-outline whitespace-nowrap transition-colors duration-state-change hover:text-on-primary hover:border-accent/50"
-              >
-                {client}
-              </div>
-            ))}
+        </div>
+
+        <div className="client-marquee-wrapper client-marquee-mask w-full overflow-hidden mt-4 py-2">
+          <div className="client-marquee-track">
+            <div className="flex items-stretch gap-3.5 pr-3.5">
+              {CLIENT_LOGOS.map((client) => (
+                <ClientLogoTile key={`primary-${client.name}`} client={client} />
+              ))}
+            </div>
+            <div className="client-marquee-duplicate flex items-stretch gap-3.5 pr-3.5" aria-hidden="true">
+              {CLIENT_LOGOS.map((client) => (
+                <ClientLogoTile key={`dup-${client.name}`} client={client} />
+              ))}
+            </div>
           </div>
         </div>
       </section>
     </>
+  );
+}
+
+function ClientLogoTile({ client }: { client: ClientLogoItem }) {
+  const [imgFailed, setImgFailed] = useState(false);
+  const showImage = Boolean(client.logoSrc) && !imgFailed;
+
+  return (
+    <div
+      className={`w-[196px] shrink-0 min-h-[72px] px-4 py-3 rounded border transition-all duration-state-change hover:-translate-y-0.5 flex flex-col items-center justify-center text-center ${
+        showImage
+          ? 'bg-surface border-outline hover:border-accent'
+          : 'bg-primary/45 border-on-surface-subtle/25 hover:border-accent/60 hover:bg-primary/70'
+      }`}
+    >
+      {showImage ? (
+        <img
+          src={client.logoSrc}
+          alt={`${client.name} logo`}
+          onError={() => setImgFailed(true)}
+          className="max-h-10 w-auto max-w-full object-contain"
+        />
+      ) : (
+        <>
+          <span className="font-headline text-title-md font-semibold text-on-primary/95 tracking-tight whitespace-nowrap">
+            {client.name}
+          </span>
+          <span className="font-body text-[11px] leading-tight text-outline/75 mt-0.5 whitespace-nowrap">
+            {client.sector}
+          </span>
+        </>
+      )}
+    </div>
   );
 }
