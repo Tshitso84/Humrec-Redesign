@@ -1,0 +1,213 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0f172a;
+  --color-on-primary: #ffffff;
+  --color-secondary-dark: #1e293b;
+  --color-on-secondary-dark: #ffffff;
+  --color-accent: #d97706;
+  --color-on-accent: #0f172a;
+  --color-accent-hover: #b45309;
+  --color-on-accent-hover: #ffffff;
+  --color-accent-soft: #fef3c7;
+  --color-on-accent-soft: #92400e;
+  --color-verified: #15803d;
+  --color-on-verified: #ffffff;
+  --color-verified-container: #dcfce7;
+  --color-on-verified-container: #14532d;
+  --color-surface: #ffffff;
+  --color-on-surface: #0f172a;
+  --color-surface-container-low: #f8fafc;
+  --color-on-surface-container-low: #0f172a;
+  --color-surface-container: #f1f5f9;
+  --color-on-surface-container: #1e293b;
+  --color-on-surface-muted: #475569;
+  --color-on-surface-subtle: #64748b;
+  --color-outline: #e2e8f0;
+  --color-outline-strong: #cbd5e1;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+
+  --font-display: "Wix Madefor Display", sans-serif;
+  --font-headline: "Wix Madefor Display", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+
+  --text-display-lg: 3rem;
+  --text-display-lg--line-height: 3.375rem;
+  --text-display-lg--letter-spacing: -0.75px;
+
+  --text-display-lg-mobile: 2rem;
+  --text-display-lg-mobile--line-height: 2.375rem;
+  --text-display-lg-mobile--letter-spacing: -0.5px;
+
+  --text-headline-lg: 2.25rem;
+  --text-headline-lg--line-height: 2.625rem;
+  --text-headline-lg--letter-spacing: -0.5px;
+
+  --text-headline-lg-mobile: 1.75rem;
+  --text-headline-lg-mobile--line-height: 2.125rem;
+  --text-headline-lg-mobile--letter-spacing: -0.25px;
+
+  --text-headline-md: 1.5rem;
+  --text-headline-md--line-height: 1.875rem;
+  --text-headline-md--letter-spacing: -0.25px;
+
+  --text-title-lg: 1.25rem;
+  --text-title-lg--line-height: 1.75rem;
+  --text-title-lg--letter-spacing: -0.1px;
+
+  --text-title-md: 1rem;
+  --text-title-md--line-height: 1.5rem;
+
+  --text-body-lg: 1.125rem;
+  --text-body-lg--line-height: 1.75rem;
+
+  --text-body-md: 0.9375rem;
+  --text-body-md--line-height: 1.5rem;
+
+  --text-body-sm: 0.8125rem;
+  --text-body-sm--line-height: 1.25rem;
+
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1.25rem;
+
+  --text-label-sm: 0.75rem;
+  --text-label-sm--line-height: 1rem;
+  --text-label-sm--letter-spacing: 0.4px;
+
+  --text-mono-sm: 0.75rem;
+  --text-mono-sm--line-height: 1.125rem;
+
+  --transition-duration-state-change: 150ms;
+  --transition-duration-surface-enter: 250ms;
+  --transition-duration-surface-exit: 150ms;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: var(--color-on-surface);
+    background-color: var(--color-surface);
+  }
+
+  dialog::backdrop {
+    background: rgba(15, 23, 42, 0.55);
+    backdrop-filter: blur(4px);
+  }
+
+  dialog[open] {
+    animation: dialog-fade-in 180ms cubic-bezier(0.2, 0, 0, 1);
+  }
+
+  dialog.drawer-dialog[open] {
+    animation: drawer-slide-in 240ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+/* Industrial photography backdrops with measured contrast scrims */
+.bg-pattern-drafting {
+  background-color: #f8fafc;
+  background-image:
+    linear-gradient(
+      105deg,
+      rgba(255, 255, 255, 0.88) 0%,
+      rgba(255, 255, 255, 0.74) 50%,
+      rgba(248, 250, 252, 0.58) 100%
+    ),
+    url('/src/assets/images/bg_industrial_hero_1798281167818.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.bg-pattern-plate {
+  background-color: #f8fafc;
+  background-image: radial-gradient(rgba(15, 23, 42, 0.085) 1.25px, transparent 1.25px);
+  background-size: 22px 22px;
+}
+
+.bg-pattern-hatch {
+  background-color: #f1f5f9;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(248, 250, 252, 0.82) 0%,
+      rgba(241, 245, 249, 0.74) 100%
+    ),
+    url('/src/assets/images/bg_industrial_safety_1798281168890.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.bg-pattern-crosshair {
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.03) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.bg-pattern-blueprint {
+  background-color: #0f172a;
+  background-image:
+    linear-gradient(
+      95deg,
+      rgba(15, 23, 42, 0.84) 0%,
+      rgba(15, 23, 42, 0.58) 55%,
+      rgba(15, 23, 42, 0.74) 100%
+    ),
+    url('/src/assets/images/bg_industrial_dark_1798281167547.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.bg-pattern-footer {
+  background-color: #0f172a;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(15, 23, 42, 0.90) 0%,
+      rgba(15, 23, 42, 0.94) 100%
+    ),
+    url('/src/assets/images/bg_industrial_dark_1798281167547.jpg');
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+}
+
+@keyframes dialog-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes drawer-slide-in {
+  from {
+    opacity: 0.6;
+    transform: translateX(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  dialog[open],
+  dialog.drawer-dialog[open] {
+    animation: none;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Humrec Training Centre",
+  "description": "Compliance-ready workplace safety, fire fighting, first aid, working at heights, operator licensing, and dangerous goods training for Gauteng and Vaal Triangle industry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
