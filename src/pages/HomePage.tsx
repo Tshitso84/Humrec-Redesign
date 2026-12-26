@@ -46,7 +46,7 @@ export function HomePage({
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
             <article className="h-full bg-surface border border-outline rounded-lg p-7 shadow-sm flex flex-col justify-between gap-6">
               <div className="flex flex-col gap-3">
-                <span className="inline-flex self-start px-3 py-1 rounded-full bg-surface-container text-on-surface-container font-label text-label-sm font-semibold">
+                <span className="inline-flex self-start px-3 py-1 rounded bg-surface-container text-on-surface-container font-label text-label-sm font-semibold">
                   SHEQ Managers &amp; Operations
                 </span>
                 <h3 className="font-headline text-headline-md font-semibold text-on-surface">
@@ -68,7 +68,7 @@ export function HomePage({
 
             <article className="h-full bg-surface border border-outline rounded-lg p-7 shadow-sm flex flex-col justify-between gap-6">
               <div className="flex flex-col gap-3">
-                <span className="inline-flex self-start px-3 py-1 rounded-full bg-surface-container text-on-surface-container font-label text-label-sm font-semibold">
+                <span className="inline-flex self-start px-3 py-1 rounded bg-surface-container text-on-surface-container font-label text-label-sm font-semibold">
                   Logistics &amp; Warehousing
                 </span>
                 <h3 className="font-headline text-headline-md font-semibold text-on-surface">
@@ -90,7 +90,7 @@ export function HomePage({
 
             <article className="h-full bg-surface border border-outline rounded-lg p-7 shadow-sm flex flex-col justify-between gap-6">
               <div className="flex flex-col gap-3">
-                <span className="inline-flex self-start px-3 py-1 rounded-full bg-surface-container text-on-surface-container font-label text-label-sm font-semibold">
+                <span className="inline-flex self-start px-3 py-1 rounded bg-surface-container text-on-surface-container font-label text-label-sm font-semibold">
                   HR &amp; SDF Teams
                 </span>
                 <h3 className="font-headline text-headline-md font-semibold text-on-surface">
@@ -140,7 +140,7 @@ export function HomePage({
                 className="h-full bg-surface border border-outline rounded-md p-6 shadow-sm flex flex-col justify-between gap-5 hover:border-outline-strong transition-colors duration-state-change"
               >
                 <header className="flex flex-col gap-2.5">
-                  <span className="inline-flex self-start items-center px-2.5 py-0.5 rounded-full bg-verified-container text-on-verified-container font-label text-label-sm font-semibold">
+                  <span className="inline-flex self-start items-center px-2.5 py-0.5 rounded bg-verified-container text-on-verified-container font-label text-label-sm font-semibold">
                     {course.status}
                   </span>
                   <h3 className="font-headline text-title-lg font-semibold text-on-surface">

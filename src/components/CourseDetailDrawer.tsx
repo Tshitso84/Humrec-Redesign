@@ -50,7 +50,7 @@ export function CourseDetailDrawer({
           <header className="sticky top-0 z-10 flex items-center justify-between gap-4 px-6 py-5 border-b border-outline bg-surface">
             <div>
               <span
-                className={`inline-flex items-center px-2.5 py-0.5 rounded-full font-label text-label-sm font-semibold ${pillClass}`}
+                className={`inline-flex items-center px-2.5 py-0.5 rounded font-label text-label-sm font-semibold ${pillClass}`}
               >
                 {course.status}
               </span>

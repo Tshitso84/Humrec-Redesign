@@ -44,7 +44,7 @@ export function AccreditationsPage({
                       <span className="font-headline text-title-lg font-semibold text-on-surface">
                         {acc.shortLabel}
                       </span>
-                      <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-verified-container text-on-verified-container font-label text-label-sm font-semibold">
+                      <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded bg-verified-container text-on-verified-container font-label text-label-sm font-semibold">
                         <span className="w-1.5 h-1.5 rounded-full bg-verified" aria-hidden="true" />
                         Active
                       </span>

@@ -74,16 +74,16 @@ export function AccreditationsAndClients({
         </div>
       </section>
 
-      <section className="bg-surface py-12 border-b border-outline">
+      <section className="bg-secondary-dark py-12 lg:py-14 border-b border-on-surface-subtle/20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center gap-6">
-          <p className="font-body text-body-md text-on-surface-subtle text-center">
+          <p className="font-body text-body-md text-outline text-center">
             Trusted by safety officers, HR teams, and operations leaders across South Africa.
           </p>
-          <div className="w-full grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-9 gap-4 items-center text-center">
+          <div className="w-full grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-9 gap-3.5 items-center text-center">
             {CLIENT_LOGOS.map((client) => (
               <div
                 key={client}
-                className="py-3 px-2 rounded border border-outline/60 bg-surface-container-low font-headline text-title-md font-semibold text-on-surface-muted whitespace-nowrap"
+                className="py-3 px-2 rounded border border-on-surface-subtle/25 bg-primary/45 font-headline text-title-md font-semibold text-outline whitespace-nowrap transition-colors duration-state-change hover:text-on-primary hover:border-accent/50"
               >
                 {client}
               </div>

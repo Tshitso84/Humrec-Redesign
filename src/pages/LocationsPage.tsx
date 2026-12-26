@@ -38,7 +38,7 @@ export function LocationsPage({ onOpenQuote }: LocationsPageProps) {
                 className="h-full bg-surface border border-outline rounded-lg p-7 shadow-sm flex flex-col justify-between gap-6"
               >
                 <div className="flex flex-col gap-3">
-                  <span className="inline-flex self-start px-3 py-1 rounded-full bg-surface-container text-on-surface-container font-label text-label-sm font-semibold">
+                  <span className="inline-flex self-start px-3 py-1 rounded bg-surface-container text-on-surface-container font-label text-label-sm font-semibold">
                     {campus.badge}
                   </span>
                   <h2 className="font-headline text-headline-md font-semibold text-on-surface">
@@ -122,7 +122,7 @@ export function LocationsPage({ onOpenQuote }: LocationsPageProps) {
               {SERVICE_AREA_TOWNS.map((town) => (
                 <span
                   key={town}
-                  className="px-3.5 py-1.5 rounded-full bg-surface-container text-on-surface font-body text-body-sm border border-outline"
+                  className="px-3.5 py-1.5 rounded bg-surface-container text-on-surface font-body text-body-sm border border-outline"
                 >
                   {town}
                 </span>

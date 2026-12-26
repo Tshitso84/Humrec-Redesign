@@ -37,7 +37,7 @@ export function CompliancePackPage({
             <div className="p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-7 flex flex-col gap-5">
                 <div>
-                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-verified-container text-on-verified-container font-label text-label-sm font-semibold">
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-verified-container text-on-verified-container font-label text-label-sm font-semibold">
                     <ClipboardCheck className="w-4 h-4" aria-hidden="true" />
                     <span>Vendor Onboarding Ready</span>
                   </span>

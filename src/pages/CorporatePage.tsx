@@ -76,7 +76,7 @@ export function CorporatePage({ onOpenQuote }: CorporatePageProps) {
       <section className="bg-pattern-drafting py-14 lg:py-20 border-b border-outline">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-5 flex flex-col gap-4">
-            <span className="inline-flex self-start items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container text-on-surface-container font-label text-label-sm font-semibold">
+            <span className="inline-flex self-start items-center gap-1.5 px-3 py-1 rounded bg-surface-container text-on-surface-container font-label text-label-sm font-semibold">
               <HardHat className="w-4 h-4 text-accent-hover" aria-hidden="true" />
               <span>How On-Site Delivery Works</span>
             </span>

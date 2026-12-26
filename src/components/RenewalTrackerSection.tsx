@@ -42,7 +42,7 @@ export function RenewalTrackerSection({ onRegisterRenewal }: RenewalTrackerSecti
     <section id="renewal-tracker" className="bg-pattern-blueprint text-on-primary">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
         <div className="lg:col-span-6 flex flex-col gap-5">
-          <span className="inline-flex self-start items-center gap-2 px-3 py-1 rounded-full bg-secondary-dark text-on-secondary-dark font-label text-label-sm font-semibold border border-on-surface-subtle/30">
+          <span className="inline-flex self-start items-center gap-2 px-3 py-1 rounded bg-secondary-dark text-on-secondary-dark font-label text-label-sm font-semibold border border-on-surface-subtle/30">
             Automated Compliance Retention
           </span>
           <h2 className="font-headline text-headline-lg-mobile lg:text-headline-lg font-bold text-on-primary text-balance">
@@ -141,7 +141,7 @@ export function RenewalTrackerSection({ onRegisterRenewal }: RenewalTrackerSecti
               </form>
             ) : (
               <div className="py-6 flex flex-col items-start gap-3">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-verified-container text-on-verified-container font-label text-label-sm font-semibold">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-verified-container text-on-verified-container font-label text-label-sm font-semibold">
                   <CheckCircle2 className="w-4 h-4" aria-hidden="true" />
                   <span>Renewal Schedule Registered</span>
                 </div>
