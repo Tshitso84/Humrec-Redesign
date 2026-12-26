@@ -16,7 +16,7 @@ export function HeroSection({ onOpenQuote }: HeroSectionProps) {
     <section className="relative bg-primary text-on-primary py-12 lg:py-24 border-b border-secondary-dark overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
         <div className="lg:col-span-7 flex flex-col items-start gap-6">
-          <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-verified-container text-on-verified-container font-label text-label-sm font-semibold">
+          <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded bg-verified-container text-on-verified-container font-label text-label-sm font-semibold">
             <span className="w-2 h-2 rounded-full bg-verified shrink-0" aria-hidden="true" />
             <span>SETA, QCTO &amp; Dept. of Labour Accredited · Est. 1990</span>
           </span>

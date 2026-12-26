@@ -94,7 +94,7 @@ export function CoursesPage({ onOpenCourseDetail, onOpenQuote }: CoursesPageProp
                     role="tab"
                     aria-selected={isActive}
                     onClick={() => handleSelectCategory(cat)}
-                    className={`min-h-[44px] px-4 py-2 rounded-full font-label text-label-lg font-semibold transition-colors duration-state-change whitespace-nowrap cursor-pointer ${
+                    className={`min-h-[44px] px-4 py-2 rounded font-label text-label-lg font-semibold transition-colors duration-state-change whitespace-nowrap cursor-pointer ${
                       isActive
                         ? 'bg-primary text-on-primary'
                         : 'bg-surface border border-outline text-on-surface-muted hover:text-on-surface hover:border-outline-strong'
@@ -106,7 +106,7 @@ export function CoursesPage({ onOpenCourseDetail, onOpenQuote }: CoursesPageProp
               })}
             </div>
 
-            <label className="inline-flex items-center gap-2.5 min-h-[44px] px-4 py-2 rounded-full border border-outline-strong bg-surface cursor-pointer select-none self-start lg:self-auto shrink-0">
+            <label className="inline-flex items-center gap-2.5 min-h-[44px] px-4 py-2 rounded border border-outline-strong bg-surface cursor-pointer select-none self-start lg:self-auto shrink-0">
               <input
                 type="checkbox"
                 checked={onsiteOnly}
@@ -167,7 +167,7 @@ export function CoursesPage({ onOpenCourseDetail, onOpenQuote }: CoursesPageProp
                   >
                     <header className="flex flex-col gap-2.5">
                       <span
-                        className={`inline-flex self-start items-center px-2.5 py-0.5 rounded-full ${pillClass} font-label text-label-sm font-semibold`}
+                        className={`inline-flex self-start items-center px-2.5 py-0.5 rounded ${pillClass} font-label text-label-sm font-semibold`}
                       >
                         {course.status}
                       </span>

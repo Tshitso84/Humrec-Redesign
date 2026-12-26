@@ -133,7 +133,7 @@ export function QuoteDrawer({ open, initialOptions, onClose, onSaveQuote }: Quot
             >
               Request a Training Quote
             </h2>
-            <span className="inline-flex items-center gap-1.5 mt-1 px-2.5 py-0.5 rounded-full bg-verified-container text-on-verified-container font-label text-label-sm font-semibold">
+            <span className="inline-flex items-center gap-1.5 mt-1 px-2.5 py-0.5 rounded bg-verified-container text-on-verified-container font-label text-label-sm font-semibold">
               Response within 1 business day
             </span>
           </div>
@@ -255,7 +255,7 @@ export function QuoteDrawer({ open, initialOptions, onClose, onSaveQuote }: Quot
                     selectedCourses.map((title, idx) => (
                       <span
                         key={title}
-                        className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container text-on-surface font-label text-label-sm font-semibold"
+                        className="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-surface-container text-on-surface font-label text-label-sm font-semibold"
                       >
                         <span>{title}</span>
                         <button
@@ -332,7 +332,7 @@ export function QuoteDrawer({ open, initialOptions, onClose, onSaveQuote }: Quot
                       }}
                       className="rounded border-outline-strong text-accent-hover focus:ring-primary"
                     />
-                    <span className="font-label text-label-sm font-semibold text-on-accent-soft bg-accent-soft px-2 py-0.5 rounded-full">
+                    <span className="font-label text-label-sm font-semibold text-on-accent-soft bg-accent-soft px-2 py-0.5 rounded">
                       Urgent / This Month
                     </span>
                   </label>
@@ -382,7 +382,7 @@ export function QuoteDrawer({ open, initialOptions, onClose, onSaveQuote }: Quot
           </div>
         ) : (
           <div className="p-6 flex-1 flex flex-col justify-center gap-5">
-            <div className="inline-flex self-start items-center gap-2 px-3 py-1 rounded-full bg-verified-container text-on-verified-container font-label text-label-sm font-semibold">
+            <div className="inline-flex self-start items-center gap-2 px-3 py-1 rounded bg-verified-container text-on-verified-container font-label text-label-sm font-semibold">
               <CheckCircle2 className="w-4 h-4" aria-hidden="true" />
               <span>Quote Request Logged</span>
             </div>
