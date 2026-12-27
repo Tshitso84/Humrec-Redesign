@@ -16,6 +16,29 @@ export function AccreditationsAndClients({
 }: AccreditationsAndClientsProps) {
   return (
     <>
+      <section className="bg-primary py-12 lg:py-14 overflow-hidden">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center gap-6">
+          <p className="font-body text-body-md text-outline text-center">
+            Trusted by safety officers, HR teams, and operations leaders across South Africa.
+          </p>
+        </div>
+
+        <div className="client-marquee-wrapper client-marquee-mask w-full overflow-hidden mt-4 py-2">
+          <div className="client-marquee-track">
+            <div className="flex items-stretch gap-3.5 pr-3.5">
+              {CLIENT_LOGOS.map((client) => (
+                <ClientLogoTile key={`primary-${client.name}`} client={client} />
+              ))}
+            </div>
+            <div className="client-marquee-duplicate flex items-stretch gap-3.5 pr-3.5" aria-hidden="true">
+              {CLIENT_LOGOS.map((client) => (
+                <ClientLogoTile key={`dup-${client.name}`} client={client} />
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section
         id="accreditations"
         className="bg-pattern-plate py-12 lg:py-20 border-b border-outline"
@@ -79,29 +102,6 @@ export function AccreditationsAndClients({
           </div>
         </div>
       </section>
-
-      <section className="bg-secondary-dark py-12 lg:py-14 border-b border-on-surface-subtle/20 overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center gap-6">
-          <p className="font-body text-body-md text-outline text-center">
-            Trusted by safety officers, HR teams, and operations leaders across South Africa.
-          </p>
-        </div>
-
-        <div className="client-marquee-wrapper client-marquee-mask w-full overflow-hidden mt-4 py-2">
-          <div className="client-marquee-track">
-            <div className="flex items-stretch gap-3.5 pr-3.5">
-              {CLIENT_LOGOS.map((client) => (
-                <ClientLogoTile key={`primary-${client.name}`} client={client} />
-              ))}
-            </div>
-            <div className="client-marquee-duplicate flex items-stretch gap-3.5 pr-3.5" aria-hidden="true">
-              {CLIENT_LOGOS.map((client) => (
-                <ClientLogoTile key={`dup-${client.name}`} client={client} />
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
     </>
   );
 }
@@ -115,7 +115,7 @@ function ClientLogoTile({ client }: { client: ClientLogoItem }) {
       className={`w-[196px] shrink-0 min-h-[72px] px-4 py-3 rounded border transition-all duration-state-change hover:-translate-y-0.5 flex flex-col items-center justify-center text-center ${
         showImage
           ? 'bg-surface border-outline hover:border-accent'
-          : 'bg-primary/45 border-on-surface-subtle/25 hover:border-accent/60 hover:bg-primary/70'
+          : 'bg-secondary-dark/70 border-on-surface-subtle/30 hover:border-accent/60 hover:bg-secondary-dark'
       }`}
     >
       {showImage ? (
