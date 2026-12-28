@@ -20,7 +20,7 @@ export function SiteFooter({ onOpenQuote, onOpenPolicy }: SiteFooterProps) {
               <Link to="/" className="flex items-center gap-3 self-start">
                 <div className="w-12 h-12 rounded bg-surface p-0.5 flex items-center justify-center shrink-0">
                   <img
-                    src="/assets/aistudio/Humrec_Logo_36b7965d.png"
+                    src={`${import.meta.env.BASE_URL}assets/aistudio/Humrec_Logo_36b7965d.png`}
                     alt="Humrec Human Resource Training Centre logo"
                     className="w-full h-full object-contain"
                   />

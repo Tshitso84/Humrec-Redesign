@@ -35,7 +35,7 @@ export function Header({ onOpenQuote }: HeaderProps) {
           className="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded p-1 shrink-0"
         >
           <img
-            src="/assets/aistudio/Humrec_Logo_36b7965d.png"
+            src={`${import.meta.env.BASE_URL}assets/aistudio/Humrec_Logo_36b7965d.png`}
             alt="Humrec Human Resource Training Centre logo"
             className="w-12 h-12 object-contain shrink-0"
           />

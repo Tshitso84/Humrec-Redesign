@@ -7,7 +7,7 @@ interface HeroSectionProps {
   onOpenQuote: (opts?: QuoteDrawerOptions) => void;
 }
 
-const HERO_IMAGE_PATH = '/src/assets/images/hero_training_clean_1798279821104.jpg';
+const HERO_IMAGE_PATH = `${import.meta.env.BASE_URL}src/assets/images/hero_training_clean_1798279821104.jpg`;
 
 export function HeroSection({ onOpenQuote }: HeroSectionProps) {
   const [imageError, setImageError] = useState(false);
